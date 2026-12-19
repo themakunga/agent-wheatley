@@ -1,0 +1,73 @@
+---
+version: '0.2'
+language: en-US,es
+useGitignore: true
+
+import:
+  - '@cspell/dict-es-es/cspell-ext.json'
+
+dictionaries:
+  - es-es
+  - softwareTerms
+  - filetypes
+  - typescript
+  - node
+  - npm
+  - golang
+  - python
+  - lua
+  - bash
+  - git
+  - html
+  - css
+  - docker
+  - aws
+  - k8s
+  - terraform
+  - sql
+  - project-words
+
+dictionaryDefinitions:
+  - name: project-words
+    path: ./.cspell/words.txt
+    addWords: true
+
+ignorePaths:
+  - '**/.git/**'
+  - '**/node_modules/**'
+  - '**/.pnpm-store/**'
+  - '**/.direnv/**'
+  - '**/.agent/**'
+  - '**/.nuxt/**'
+  - '**/.output/**'
+  - '**/.terraform/**'
+  - '**/vendor/**'
+  - '**/dist/**'
+  - '**/build/**'
+  - '**/coverage/**'
+  - '**/result'
+  - '**/result-*/**'
+  - '**/*.min.js'
+  - '**/*.min.css'
+  - '**/*.map'
+  - '**/*.log'
+  - '**/.env'
+  - '**/.env.*'
+  - '**/flake.lock'
+  - '**/pnpm-lock.yaml'
+  - '**/package-lock.json'
+  - '**/yarn.lock'
+  - '**/go.sum'
+  - '.cspell/words.txt'
+  - '.cspellcache'
+  - '**/.gitignore'
+  - '**/.gitattributes'
+  - '**/.prettierignore'
+  - '**/.dockerignore'
+  - '**/.npmignore'
+  - '**/.cspellcache'
+
+cache:
+  useCache: true
+  cacheLocation: ./.cspellcache
+  cacheStrategy: content
